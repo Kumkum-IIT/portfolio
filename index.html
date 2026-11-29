@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,104 +8,158 @@
 <meta property="og:title" content="Kumkum Kwatra — Data, AI & Product">
 <meta property="og:description" content="Data analytics, small language models and product leadership at ANNAM.AI, IIT Ropar. Building KnowNow.">
 <meta property="og:type" content="website">
+<meta name="theme-color" content="#09090f">
 <link rel="icon" href="assets/knownow-mark.svg">
+<script>
+  // Set theme before paint to avoid a flash.
+  (function () {
+    var t = localStorage.getItem('theme');
+    if (!t) t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    document.documentElement.dataset.theme = t;
+    document.documentElement.classList.add('js');
+  })();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=8">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=10">
 </head>
 <body>
 
-<header class="nav">
-  <a class="brand" href="#top">Kumkum Kwatra</a>
-  <nav>
+<div class="progress" aria-hidden="true"><span id="progress"></span></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Kumkum Kwatra, back to top"><span class="brand-dot"></span>Kumkum Kwatra</a>
+  <nav id="menu" aria-label="Main">
     <a href="#knownow">KnowNow</a>
     <a href="#work">Work</a>
     <a href="#experience">Experience</a>
     <a href="#projects">Projects</a>
     <a href="#skills">Skills</a>
     <a href="assets/Kumkum_Kwatra_Resume.pdf" target="_blank" rel="noopener">Resume</a>
-    <a href="#contact" class="nav-cta">Contact</a>
   </nav>
+  <div class="nav-actions">
+    <button class="icon-btn" id="theme" aria-label="Switch colour theme" title="Switch theme">
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+    </button>
+    <a href="#contact" class="nav-cta">Contact</a>
+    <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span>
+    </button>
+  </div>
 </header>
 
 <main id="top">
 
 <!-- HERO -->
 <section class="hero">
-  <p class="eyebrow">Data · Applied AI · Product</p>
-  <h1>I turn messy institutional data into decisions, and build the AI systems that act on them.</h1>
-  <p class="lede">Assistant Data Analyst at <strong><a href="https://annam.ai" target="_blank" rel="noopener">ANNAM.AI</a></strong>, the AI for Agriculture Centre of Excellence at <a href="https://www.iitrpr.ac.in" target="_blank" rel="noopener">IIT Ropar</a>. I lead product planning for an agriculture small language model, run national-scale analytics, and ship full-stack tools. On my own time I'm building <a href="#knownow">KnowNow</a>.</p>
-  <div class="hero-cta">
-    <a class="btn primary" href="#knownow">See KnowNow</a>
-    <a class="btn" href="assets/Kumkum_Kwatra_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
-    <a class="btn" href="#contact">Get in touch</a>
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <p class="pill reveal"><span class="pulse"></span>Open to product, applied AI &amp; data roles</p>
+    <h1 class="reveal">I turn messy institutional data into <span class="grad">decisions</span>, and build the AI systems that act on them.</h1>
+    <p class="roles reveal" aria-live="polite">
+      <span class="mono">currently →</span>
+      <span class="rotator" id="rotator"><span>Data analyst at ANNAM.AI</span></span>
+    </p>
+    <p class="lede reveal">Assistant Data Analyst at <strong><a href="https://annam.ai" target="_blank" rel="noopener">ANNAM.AI</a></strong>, the AI for Agriculture Centre of Excellence at <a href="https://www.iitrpr.ac.in" target="_blank" rel="noopener">IIT Ropar</a>. I lead product planning for an agriculture small language model, run national-scale analytics, and ship full-stack tools. On my own time I'm building <a href="#knownow">KnowNow</a>.</p>
+    <div class="hero-cta reveal">
+      <a class="btn primary magnetic" href="#knownow">See KnowNow <span aria-hidden="true">→</span></a>
+      <a class="btn magnetic" href="assets/Kumkum_Kwatra_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      <a class="btn ghost magnetic" href="#contact">Get in touch</a>
+    </div>
+    <dl class="stats">
+      <div class="stat reveal"><dt><span data-count="16">16</span></dt><dd>workstreams delivered in 4 months</dd></div>
+      <div class="stat reveal"><dt><span data-count="96.55" data-decimals="2">96.55</span>%</dt><dd>F1 on 13-language sentiment (Kaggle top 20) · <a href="https://github.com/Kumkum-IIT/Multilingual-Sentiment-Analysis" target="_blank" rel="noopener">code</a></dd></div>
+      <div class="stat reveal"><dt><span data-count="2110" data-sep="1">2,110</span></dt><dd>hackathon participants analysed, shared with Google · <a href="https://hackcore-analytics.vercel.app" target="_blank" rel="noopener">dashboard</a></dd></div>
+    </dl>
   </div>
-  <dl class="stats">
-    <div><dt>16</dt><dd>workstreams delivered in 4 months</dd></div>
-    <div><dt>96.55%</dt><dd>F1 on 13-language sentiment (Kaggle top 20) · <a href="https://github.com/Kumkum-IIT/Multilingual-Sentiment-Analysis" target="_blank" rel="noopener">code</a></dd></div>
-    <div><dt>2,110</dt><dd>hackathon participants analysed, shared with Google · <a href="https://hackcore-analytics.vercel.app" target="_blank" rel="noopener">dashboard</a></dd></div>
-  </dl>
+  <a class="scroll-cue" href="#knownow" aria-label="Scroll to KnowNow"><span></span></a>
 </section>
 
 <!-- KNOWNOW -->
-<section id="knownow" class="knownow">
-  <div class="kn-head">
-    <img src="assets/knownow-logo-on-light.svg" alt="knowNow" class="kn-logo">
-    <span class="tag">Founder · building now</span>
-  </div>
-  <h2>One mood tap. Eleven faces. One real-world challenge a day.</h2>
-  <p class="lede">KnowNow is a consumer app that gets students and young professionals off the screen and into small, real-life challenges that build practical skills and confidence. It's live at <a href="https://knownow.it.com" target="_blank" rel="noopener">knownow.it.com</a>.</p>
+<section id="knownow" class="section">
+  <div class="knownow reveal">
+    <div class="kn-head">
+      <img src="assets/knownow-logo-on-light.svg" alt="knowNow" class="kn-logo logo-light">
+      <img src="assets/knownow-logo-on-dark.svg" alt="knowNow" class="kn-logo logo-dark">
+      <span class="tag"><span class="pulse"></span>Founder · building now</span>
+    </div>
+    <h2>One mood tap. Eleven faces. <span class="grad">One real-world challenge a day.</span></h2>
+    <p class="lede">KnowNow is a consumer app that gets students and young professionals off the screen and into small, real-life challenges that build practical skills and confidence. It's live at <a href="https://knownow.it.com" target="_blank" rel="noopener">knownow.it.com</a>.</p>
 
-  <div class="kn-grid">
-    <div class="kn-demo" aria-label="Interactive demo of the KnowNow board">
-      <p class="demo-step" id="demo-q">How are you feeling today?</p>
-      <div class="moods" id="moods">
-        <button data-mood="low" aria-label="Low">😞</button>
-        <button data-mood="ok" aria-label="Okay">😐</button>
-        <button data-mood="high" aria-label="Great">😄</button>
+    <div class="kn-grid">
+      <div class="kn-demo" aria-label="Interactive demo of the KnowNow board">
+        <div class="demo-bar"><span></span><span></span><span></span><em>try it</em></div>
+        <p class="demo-step" id="demo-q">How are you feeling today?</p>
+        <div class="moods" id="moods">
+          <button data-mood="low" aria-label="Low">😞</button>
+          <button data-mood="ok" aria-label="Okay">😐</button>
+          <button data-mood="high" aria-label="Great">😄</button>
+        </div>
+        <div class="board" id="board" hidden></div>
+        <p class="demo-note" id="demo-note">Tap a mood to deal the board.</p>
       </div>
-      <div class="board" id="board" hidden></div>
-      <p class="demo-note" id="demo-note">Tap a mood to deal the board.</p>
+
+      <div class="kn-points">
+        <div class="point">
+          <span class="num">01</span>
+          <h3>Revealed, not browsed</h3>
+          <p>The board shows eleven face-down tiles. Each emoji signals the <em>kind</em> of challenge (🧭 go somewhere, 🧠 learn something, 🔧 unstick something), so choice survives while the specific task stays a surprise. One re-roll: zero would assign the impossible, unlimited turns it back into a menu.</p>
+        </div>
+        <div class="point">
+          <span class="num">02</span>
+          <h3>Mood sets the effort ceiling</h3>
+          <p>Built on Fogg's B = MAP. A bad day lowers ability, so the app lowers the cost of the challenge, not its quality. Effort runs from 1 "quiet" to 5 "exposed".</p>
+        </div>
+        <div class="point">
+          <span class="num">03</span>
+          <h3>A small model with a narrow job</h3>
+          <p>A locally hosted small language model doesn't invent challenges. A hand-authored, human-reviewed bank supplies them, code selects eleven, and the model does four constrained rewrites: the challenge, why it matters to you, an if-then plan, and a reflection prompt.</p>
+        </div>
+        <div class="point">
+          <span class="num">04</span>
+          <h3>Goals that understand "less"</h3>
+          <p>Embeddings are nearly blind to negation ("spend <em>less</em> time alone" sits at 0.961 cosine to "more"). KnowNow maps goals to tags with a model and directional rules, so it never credits you for the opposite of what you asked.</p>
+        </div>
+      </div>
     </div>
 
-    <div class="kn-points">
-      <div>
-        <h3>Revealed, not browsed</h3>
-        <p>The board shows eleven face-down tiles. Each emoji signals the <em>kind</em> of challenge (🧭 go somewhere, 🧠 learn something, 🔧 unstick something), so choice survives while the specific task stays a surprise. One re-roll: zero would assign the impossible, unlimited turns it back into a menu.</p>
-      </div>
-      <div>
-        <h3>Mood sets the effort ceiling</h3>
-        <p>Built on Fogg's B = MAP. A bad day lowers ability, so the app lowers the cost of the challenge, not its quality. Effort runs from 1 "quiet" to 5 "exposed".</p>
-      </div>
-      <div>
-        <h3>A small model with a narrow job</h3>
-        <p>A locally hosted small language model doesn't invent challenges. A hand-authored, human-reviewed bank supplies them, code selects eleven, and the model does four constrained rewrites: the challenge, why it matters to you, an if-then plan, and a reflection prompt.</p>
-      </div>
-      <div>
-        <h3>Goals that understand "less"</h3>
-        <p>Embeddings are nearly blind to negation ("spend <em>less</em> time alone" sits at 0.961 cosine to "more"). KnowNow maps goals to tags with a model and directional rules, so it never credits you for the opposite of what you asked.</p>
-      </div>
+    <div class="kn-strip">
+      <div><h4>Shipped</h4><p>Mood check-in, effort levels, reflection chips, streak-restoring coins, post-challenge mini-game, social feed with photos and voice notes, human-reviewed challenge suggestions, passkeys, push reminders, account deletion, staff access log.</p></div>
+      <div><h4>Stack</h4><p>Python server with a local SLM, curated challenge bank and tagger · Vite web front end · Docker / Gunicorn · own brand system and logo.</p></div>
+      <div><h4>Next</h4><p>A 40-item product backlog (Nov 2026) with an owner, acceptance criteria and a metric per item: trust and legal hardening first, then activation, a real landing page, and reminders that reach iPhone users.</p></div>
     </div>
+    <p class="links"><a class="btn primary magnetic" href="https://knownow.it.com" target="_blank" rel="noopener">Try KnowNow live ↗</a></p>
   </div>
-
-  <div class="kn-strip">
-    <div><h4>Shipped</h4><p>Mood check-in, effort levels, reflection chips, streak-restoring coins, post-challenge mini-game, social feed with photos and voice notes, human-reviewed challenge suggestions, passkeys, push reminders, account deletion, staff access log.</p></div>
-    <div><h4>Stack</h4><p>Python server with a local SLM, curated challenge bank and tagger · Vite web front end · Docker / Gunicorn · own brand system and logo.</p></div>
-    <div><h4>Next</h4><p>A 40-item product backlog (Nov 2026) with an owner, acceptance criteria and a metric per item: trust and legal hardening first, then activation, a real landing page, and reminders that reach iPhone users.</p></div>
-  </div>
-  <p class="links"><a class="chip" href="https://knownow.it.com" target="_blank" rel="noopener">Try KnowNow live ↗</a></p>
 </section>
 
 <!-- SELECTED WORK -->
-<section id="work">
-  <p class="eyebrow">Selected work · Jul – Nov 2026</p>
-  <h2>What I've delivered recently</h2>
-  <div class="cards">
-    <article class="card feature">
+<section id="work" class="section">
+  <div class="section-head reveal">
+    <p class="eyebrow">Selected work · Jul – Nov 2026</p>
+    <h2>What I've delivered recently</h2>
+  </div>
+  <div class="filters reveal" role="group" aria-label="Filter work" data-target="#work-grid">
+    <button class="active" data-filter="all">All</button>
+    <button data-filter="ai">AI &amp; ML</button>
+    <button data-filter="product">Product</button>
+    <button data-filter="data">Data</button>
+    <button data-filter="eng">Engineering</button>
+    <button data-filter="lead">Leadership</button>
+  </div>
+  <div class="cards" id="work-grid">
+    <article class="card feature reveal" data-tags="product ai">
       <span class="cat">Product · AI strategy</span>
       <h3>Agri-SLM v1: PRD and programme plan</h3>
       <p>Wrote the operating plan for an open 3–4B-parameter model for Indian agriculture in 11 Indic languages plus English.</p>
+      <div class="mini-stats">
+        <div><b>38</b><span>weeks</span></div>
+        <div><b>7</b><span>decision gates</span></div>
+        <div><b>12</b><span>languages</span></div>
+        <div><b>5</b><span>weekly KPIs</span></div>
+      </div>
       <ul>
         <li>38 weeks, 6 phases, 7 pre-registered decision gates with pass criteria</li>
         <li>7 success criteria and 5 balanced KPIs reviewed weekly</li>
@@ -113,13 +167,13 @@
       </ul>
       <p class="links"><a class="chip" href="https://docs.google.com/document/d/1wcRUcLDfe8zK2AS7EcSaxaHGlyUMByKWQH8mln88LmA/view" target="_blank" rel="noopener">Read the kick-off brief ↗</a> <a class="chip" href="https://github.com/Kumkum-IIT/mac_experimentation_slm" target="_blank" rel="noopener">AgriSLM Lab: on-device training workbench ↗</a></p>
     </article>
-    <article class="card">
+    <article class="card reveal" data-tags="data">
       <span class="cat">Data analytics</span>
       <h3>HackCore 2026 analytics</h3>
       <p>Live dashboard for a national hackathon: 556 teams, 2,110 participants, 299 raw institution spellings normalised to 224 institutions across 26 states/UTs, with an auditable data-quality panel. Shared with Google.</p>
       <p class="links"><a class="chip" href="https://hackcore-analytics.vercel.app" target="_blank" rel="noopener">Live dashboard ↗</a> <a class="chip" href="https://github.com/Kumkum-IIT/hackcore-analytics" target="_blank" rel="noopener">Code ↗</a></p>
     </article>
-    <article class="card wide">
+    <article class="card wide reveal" data-tags="ai">
       <span class="cat">AI research</span>
       <h3>SLM architecture & module evaluation</h3>
       <p>Designed the evaluation framework for the SLM's Input Understanding Engine: nine modules across three stages (speech, language, dialect, intent, safety, prompt injection, OCR, vision, routing), scored on a governed 2,340-item corpus from real farmer queries.</p>
@@ -129,49 +183,63 @@
         <li>Oracle ablation ranked Vision (+17.8 pts) and OCR (+9.3) as the first fixes</li>
         <li>CI release gates (55/55 passing), proven by injecting faults they must catch</li>
       </ul>
+      <div class="bars" aria-label="Oracle ablation: end-to-end headroom by module">
+        <div style="--v:100%"><span>Vision</span><i></i><b>+17.78</b></div>
+        <div style="--v:52%"><span>OCR</span><i></i><b>+9.33</b></div>
+        <div style="--v:13.5%"><span>Intent</span><i></i><b>+2.40</b></div>
+        <div style="--v:12.4%"><span>Complexity</span><i></i><b>+2.20</b></div>
+        <div style="--v:11.8%"><span>ASR</span><i></i><b>+2.09</b></div>
+      </div>
       <p class="links"><a class="chip" href="assets/IUE_Evaluation_Framework.pdf" target="_blank" rel="noopener">View the presentation ↗</a> <a class="chip" href="https://github.com/Kumkum-IIT/context_engines_evaluations" target="_blank" rel="noopener">Context-engine evaluation harness ↗</a> <span class="chip conf" title="Shared on request">🔒 IUE evaluation repo · Confidential</span></p>
     </article>
-    <article class="card">
+    <article class="card reveal" data-tags="eng">
       <span class="cat">Full-stack engineering</span>
       <h3>NIRF360 portal</h3>
       <p>Replaced email-and-spreadsheet data collection for every IIT Ropar department. React + TypeScript, Node/Express, PostgreSQL via TypeORM, JWT auth, file uploads, Docker.</p>
       <p class="links"><a class="chip" href="https://github.com/Kumkum-IIT/nirf360" target="_blank" rel="noopener">Code ↗</a></p>
     </article>
-    <article class="card">
+    <article class="card reveal" data-tags="data">
       <span class="cat">Policy research</span>
       <h3>Urea diversion analysis</h3>
       <p>Quantified industrial diversion rising from 0.45 to 1.7 MMT (+278%), traced it to a ~10× subsidy price gap, mapped hotspots, and proposed linking PM-KISAN land records with iFMS sales to flag anomalies.</p>
       <p class="links"><span class="chip conf" title="Shared on request">🔒 Analysis & source register · Confidential</span></p>
     </article>
-    <article class="card wide">
+    <article class="card wide reveal" data-tags="lead data">
       <span class="cat">Rankings · stakeholders</span>
       <h3>THE, IIRF & QS rankings</h3>
       <p>Coordinated data across 20+ department contacts for three ranking exercises, reusing one network instead of starting fresh each time.</p>
+      <div class="mini-stats">
+        <div><b>3</b><span>ranking exercises</span></div>
+        <div><b>20+</b><span>department contacts</span></div>
+        <div><b>10+</b><span>offices for THE Impact</span></div>
+      </div>
     </article>
-    <article class="card full">
+    <article class="card full reveal" data-tags="lead ai">
       <span class="cat">Teaching</span>
       <h3>2-week AI lecture series</h3>
       <p>Taught a two-week course for students at Baba Farid and HRIT universities, taking them from AI fundamentals to how transformers work.</p>
       <dl class="syllabus">
-        <div><dt>Foundations</dt><dd>Traditional programming vs ML; AI ⊃ ML ⊃ DL ⊃ GenAI; the ML pipeline from data collection to deployment; maths, tools (pandas, NumPy, PyTorch) and infrastructure</dd></div>
-        <div><dt>Learning theory</dt><dd>Overfitting and underfitting; No Free Lunch theorem; gradient descent; vanishing gradients</dd></div>
-        <div><dt>Neural networks</dt><dd>Neurons and MLPs; ReLU, Leaky ReLU, sigmoid, tanh, softmax; ANN vs CNN; RNN types</dd></div>
-        <div><dt>Loss functions</dt><dd>MSE, MAE and Huber for regression; binary and categorical cross-entropy and hinge loss for classification</dd></div>
-        <div><dt>Language and attention</dt><dd>Word, character and subword tokenisation; embeddings; query, key and value; self-attention; encoders and decoders</dd></div>
-        <div><dt>Modern AI practice</dt><dd>Transfer learning and fine-tuning; GANs; prompts vs agent loops; context; APIs, MCP, AI agents and tool calling</dd></div>
+        <div><dt><span class="mono">01</span>Foundations</dt><dd>Traditional programming vs ML; AI ⊃ ML ⊃ DL ⊃ GenAI; the ML pipeline from data collection to deployment; maths, tools (pandas, NumPy, PyTorch) and infrastructure</dd></div>
+        <div><dt><span class="mono">02</span>Learning theory</dt><dd>Overfitting and underfitting; No Free Lunch theorem; gradient descent; vanishing gradients</dd></div>
+        <div><dt><span class="mono">03</span>Neural networks</dt><dd>Neurons and MLPs; ReLU, Leaky ReLU, sigmoid, tanh, softmax; ANN vs CNN; RNN types</dd></div>
+        <div><dt><span class="mono">04</span>Loss functions</dt><dd>MSE, MAE and Huber for regression; binary and categorical cross-entropy and hinge loss for classification</dd></div>
+        <div><dt><span class="mono">05</span>Language and attention</dt><dd>Word, character and subword tokenisation; embeddings; query, key and value; self-attention; encoders and decoders</dd></div>
+        <div><dt><span class="mono">06</span>Modern AI practice</dt><dd>Transfer learning and fine-tuning; GANs; prompts vs agent loops; context; APIs, MCP, AI agents and tool calling</dd></div>
       </dl>
     </article>
   </div>
 </section>
 
 <!-- EXPERIENCE -->
-<section id="experience">
-  <p class="eyebrow">Experience</p>
-  <h2>Where I've worked</h2>
-  <ol class="timeline">
-    <li>
-      <div class="when">Mar 2025 – Present</div>
-      <div>
+<section id="experience" class="section">
+  <div class="section-head reveal">
+    <p class="eyebrow">Experience</p>
+    <h2>Where I've worked</h2>
+  </div>
+  <ol class="timeline" id="timeline">
+    <li class="reveal">
+      <div class="when"><span class="now">Now</span>Mar 2025 – Present</div>
+      <div class="tl-card">
         <h3>Assistant Data Analyst · <a href="https://annam.ai" target="_blank" rel="noopener">ANNAM.AI</a>, <a href="https://www.iitrpr.ac.in" target="_blank" rel="noopener">IIT Ropar</a></h3>
         <ul>
           <li>Own the consolidated data of every IIT Ropar department: the ranking team's single source of truth.</li>
@@ -182,9 +250,9 @@
         </ul>
       </div>
     </li>
-    <li>
+    <li class="reveal">
       <div class="when">Jun 2024 – Feb 2025</div>
-      <div>
+      <div class="tl-card">
         <h3>Web Developer · <a href="https://www.snakescript.com" target="_blank" rel="noopener">Snakescript Solutions LLP</a></h3>
         <ul>
           <li>Built AI-powered tools (automation, chatbots, LLM features) on scalable Django/DRF applications.</li>
@@ -193,9 +261,9 @@
         <p class="links"><a class="chip" href="https://github.com/Kumkum-IIT/LLM-chatbot" target="_blank" rel="noopener">LLM chatbot (Django + OpenAI) ↗</a> <a class="chip" href="https://github.com/Kumkum-IIT/DRF-project" target="_blank" rel="noopener">DRF project ↗</a> <a class="chip" href="https://github.com/Kumkum-IIT/Django-chatapp" target="_blank" rel="noopener">Django chat app ↗</a></p>
       </div>
     </li>
-    <li>
+    <li class="reveal">
       <div class="when">Jul 2022 – Feb 2023</div>
-      <div>
+      <div class="tl-card">
         <h3>Cyber Intern · Chandigarh Police (with Infosys)</h3>
         <ul><li>Anomaly detection and real-time cyber-threat analysis.</li></ul>
       </div>
@@ -204,69 +272,176 @@
 </section>
 
 <!-- PROJECTS & PUBLICATIONS -->
-<section id="projects">
-  <p class="eyebrow">Projects & publications</p>
-  <h2>Research and builds</h2>
+<section id="projects" class="section">
+  <div class="section-head reveal">
+    <p class="eyebrow">Projects & publications</p>
+    <h2>Research and builds</h2>
+  </div>
   <div class="pubs">
-    <article>
+    <article class="pub reveal">
       <span class="cat">Full research paper · Presented, Nov 2026</span>
       <h3>AgriPerceiver: A Parameter-Efficient Vision-Language Model for Structured Macroscopic Crop Phenotyping</h3>
       <p>4th International Conference on Agriculture-Centric Computation (ICA 2026, Springer), IIT Ropar, 1–4 Nov 2026.</p>
-      <p class="links"><a class="chip" href="assets/ICA2026_Presentation_Certificate.jpg" target="_blank" rel="noopener">Presentation certificate ↗</a></p>
+      <p class="links"><a class="chip" data-lightbox href="assets/ICA2026_Presentation_Certificate.jpg" target="_blank" rel="noopener">Presentation certificate ↗</a></p>
     </article>
-    <article>
+    <article class="pub reveal">
       <span class="cat">Book chapter · Mar 2024</span>
       <h3>Employing Data Analytics to Boost Customer Purchase & Experience</h3>
       <p>In <em>Innovative Management Strategies in Business</em>; presented at a national conference, PEC Chandigarh.</p>
     </article>
   </div>
-  <ul class="proj-list">
-    <li><strong><a href="https://github.com/Kumkum-IIT/Multilingual-Sentiment-Analysis" target="_blank" rel="noopener">Multilingual Sentiment Analysis ↗</a></strong><span>LLaMA 3.1-8B + LoRA across 13 Indian languages. 96.55% F1, Kaggle top 20.</span><em>2026</em></li>
-    <li><strong>Product-management portal</strong><span>One place to upload and track every project update. <small class="conf-tag">Confidential</small></span><em>2026</em></li>
-    <li><strong><a href="https://github.com/Kumkum-IIT/mac_experimentation_slm" target="_blank" rel="noopener">AgriSLM Lab ↗</a></strong><span>On-device workbench for an agricultural language model on Apple silicon: corpus expansion, LoRA fine-tuning, evaluation and local serving.</span><em>2026</em></li>
-    <li><strong><a href="https://github.com/Kumkum-IIT/context_engines_evaluations" target="_blank" rel="noopener">Context Engines Evaluation ↗</a></strong><span>Runnable harness turning a data-quality framework into 68 measured metrics.</span><em>2026</em></li>
-    <li><strong><a href="https://github.com/Kumkum-IIT/Multilingual-Speech-Recognition" target="_blank" rel="noopener">Multilingual Speech Recognition ↗</a></strong><span>Whisper-based ASR for English, Hindi, Urdu and Tamil with language identification.</span><em>2026</em></li>
-    <li><strong><a href="https://github.com/Kumkum-IIT/agriculture_pest_detection" target="_blank" rel="noopener">Rice Pest Detection ↗</a></strong><span>YOLOv8 object detection across 24 rice pest species.</span><em>2026</em></li>
-    <li><strong><a href="https://github.com/Kumkum-IIT/Plant_disease_Classification" target="_blank" rel="noopener">Plant Disease Classification ↗</a></strong><span>EfficientNet-B3 transfer learning over 38 disease classes with mixed precision.</span><em>2026</em></li>
-    <li><strong><a href="https://github.com/Kumkum-IIT/Depth-Estimation" target="_blank" rel="noopener">Monocular Depth Estimation ↗</a></strong><span>Depth Anything V2 Large pipeline in PyTorch.</span><em>2026</em></li>
-    <li><strong><a href="https://github.com/Kumkum-IIT/Denoising-and-4x-Super-Resolution-of-Low-Light-Images" target="_blank" rel="noopener">Low-Light 4× Super-Resolution ↗</a></strong><span>Fine-tuned Real-ESRGAN x4+ to denoise and upscale low-light images.</span><em>2026</em></li>
-    <li><strong>NIRF Ranking Analysis, IIT Ropar</strong><span>Python, Pandas and Power BI to find ranking gaps and performance trends.</span><em>2025</em></li>
-    <li><strong><a href="https://github.com/Kumkum-IIT/jira_scraper" target="_blank" rel="noopener">Apache Jira Scraping Pipeline ↗</a></strong><span>Fault-tolerant scraper turning public Jira issues into LLM training data.</span><em>2025</em></li>
-    <li><strong>AI Web Scraper with Bots</strong><span>Selenium, BeautifulSoup and LangChain for structured extraction.</span><em>2024</em></li>
-    <li><strong><a href="https://github.com/Kumkum-IIT/Flask-jinja-app" target="_blank" rel="noopener">Influencer Sponsorship Platform ↗</a></strong><span>Flask, Redis and Celery with async workflows and role-based dashboards.</span><em>2024</em></li>
-    <li><strong><a href="https://github.com/Kumkum-IIT/HandDetection_using_OpenCV" target="_blank" rel="noopener">Hand Gesture Detection ↗</a></strong><span>Real-time OpenCV + MediaPipe gesture recognition on webcam.</span><em>2024</em></li>
-    <li><strong><a href="https://github.com/Kumkum-IIT/Text-detection" target="_blank" rel="noopener">Text Detection & OCR ↗</a></strong><span>OCR and image-processing scripts for text and object detection.</span><em>2024</em></li>
-    <li><strong>Restaurant Rating Prediction</strong><span>Feature engineering and tuned scikit-learn models.</span><em>2024</em></li>
-  </ul>
+
+  <div class="proj-tools reveal">
+    <div class="filters" role="group" aria-label="Filter projects" data-target="#proj-grid">
+      <button class="active" data-filter="all">All <span class="count"></span></button>
+      <button data-filter="lang">Language &amp; speech</button>
+      <button data-filter="vision">Computer vision</button>
+      <button data-filter="data">Data &amp; ML</button>
+      <button data-filter="web">Web &amp; tools</button>
+    </div>
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="proj-search" placeholder="Search projects or tools…" aria-label="Search projects">
+      <kbd>/</kbd>
+    </label>
+  </div>
+
+  <div class="proj-grid" id="proj-grid">
+    <a class="proj reveal" data-tags="lang" href="https://github.com/Kumkum-IIT/Multilingual-Sentiment-Analysis" target="_blank" rel="noopener">
+      <div class="proj-top"><em>2026</em><span class="arrow">↗</span></div>
+      <h3>Multilingual Sentiment Analysis</h3>
+      <p>LLaMA 3.1-8B + LoRA across 13 Indian languages. 96.55% F1, Kaggle top 20.</p>
+      <div class="tags"><span>LLaMA 3.1</span><span>LoRA</span><span>NLP</span></div>
+    </a>
+    <div class="proj reveal" data-tags="web">
+      <div class="proj-top"><em>2026</em><small class="conf-tag">Confidential</small></div>
+      <h3>Product-management portal</h3>
+      <p>One place to upload and track every project update.</p>
+      <div class="tags"><span>Internal tooling</span><span>Full-stack</span></div>
+    </div>
+    <a class="proj reveal" data-tags="lang" href="https://github.com/Kumkum-IIT/mac_experimentation_slm" target="_blank" rel="noopener">
+      <div class="proj-top"><em>2026</em><span class="arrow">↗</span></div>
+      <h3>AgriSLM Lab</h3>
+      <p>On-device workbench for an agricultural language model on Apple silicon: corpus expansion, LoRA fine-tuning, evaluation and local serving.</p>
+      <div class="tags"><span>SLM</span><span>LoRA</span><span>Apple silicon</span></div>
+    </a>
+    <a class="proj reveal" data-tags="lang data" href="https://github.com/Kumkum-IIT/context_engines_evaluations" target="_blank" rel="noopener">
+      <div class="proj-top"><em>2026</em><span class="arrow">↗</span></div>
+      <h3>Context Engines Evaluation</h3>
+      <p>Runnable harness turning a data-quality framework into 68 measured metrics.</p>
+      <div class="tags"><span>Python</span><span>Evaluation</span></div>
+    </a>
+    <a class="proj reveal" data-tags="lang" href="https://github.com/Kumkum-IIT/Multilingual-Speech-Recognition" target="_blank" rel="noopener">
+      <div class="proj-top"><em>2026</em><span class="arrow">↗</span></div>
+      <h3>Multilingual Speech Recognition</h3>
+      <p>Whisper-based ASR for English, Hindi, Urdu and Tamil with language identification.</p>
+      <div class="tags"><span>Whisper</span><span>ASR</span></div>
+    </a>
+    <a class="proj reveal" data-tags="vision" href="https://github.com/Kumkum-IIT/agriculture_pest_detection" target="_blank" rel="noopener">
+      <div class="proj-top"><em>2026</em><span class="arrow">↗</span></div>
+      <h3>Rice Pest Detection</h3>
+      <p>YOLOv8 object detection across 24 rice pest species.</p>
+      <div class="tags"><span>YOLOv8</span><span>Detection</span></div>
+    </a>
+    <a class="proj reveal" data-tags="vision" href="https://github.com/Kumkum-IIT/Plant_disease_Classification" target="_blank" rel="noopener">
+      <div class="proj-top"><em>2026</em><span class="arrow">↗</span></div>
+      <h3>Plant Disease Classification</h3>
+      <p>EfficientNet-B3 transfer learning over 38 disease classes with mixed precision.</p>
+      <div class="tags"><span>EfficientNet-B3</span><span>PyTorch</span></div>
+    </a>
+    <a class="proj reveal" data-tags="vision" href="https://github.com/Kumkum-IIT/Depth-Estimation" target="_blank" rel="noopener">
+      <div class="proj-top"><em>2026</em><span class="arrow">↗</span></div>
+      <h3>Monocular Depth Estimation</h3>
+      <p>Depth Anything V2 Large pipeline in PyTorch.</p>
+      <div class="tags"><span>Depth Anything V2</span><span>PyTorch</span></div>
+    </a>
+    <a class="proj reveal" data-tags="vision" href="https://github.com/Kumkum-IIT/Denoising-and-4x-Super-Resolution-of-Low-Light-Images" target="_blank" rel="noopener">
+      <div class="proj-top"><em>2026</em><span class="arrow">↗</span></div>
+      <h3>Low-Light 4× Super-Resolution</h3>
+      <p>Fine-tuned Real-ESRGAN x4+ to denoise and upscale low-light images.</p>
+      <div class="tags"><span>Real-ESRGAN</span><span>Super-resolution</span></div>
+    </a>
+    <div class="proj reveal" data-tags="data">
+      <div class="proj-top"><em>2025</em></div>
+      <h3>NIRF Ranking Analysis, IIT Ropar</h3>
+      <p>Python, Pandas and Power BI to find ranking gaps and performance trends.</p>
+      <div class="tags"><span>Pandas</span><span>Power BI</span></div>
+    </div>
+    <a class="proj reveal" data-tags="data" href="https://github.com/Kumkum-IIT/jira_scraper" target="_blank" rel="noopener">
+      <div class="proj-top"><em>2025</em><span class="arrow">↗</span></div>
+      <h3>Apache Jira Scraping Pipeline</h3>
+      <p>Fault-tolerant scraper turning public Jira issues into LLM training data.</p>
+      <div class="tags"><span>Python</span><span>Data pipeline</span></div>
+    </a>
+    <div class="proj reveal" data-tags="data web">
+      <div class="proj-top"><em>2024</em></div>
+      <h3>AI Web Scraper with Bots</h3>
+      <p>Selenium, BeautifulSoup and LangChain for structured extraction.</p>
+      <div class="tags"><span>Selenium</span><span>BeautifulSoup</span><span>LangChain</span></div>
+    </div>
+    <a class="proj reveal" data-tags="web" href="https://github.com/Kumkum-IIT/Flask-jinja-app" target="_blank" rel="noopener">
+      <div class="proj-top"><em>2024</em><span class="arrow">↗</span></div>
+      <h3>Influencer Sponsorship Platform</h3>
+      <p>Flask, Redis and Celery with async workflows and role-based dashboards.</p>
+      <div class="tags"><span>Flask</span><span>Redis</span><span>Celery</span></div>
+    </a>
+    <a class="proj reveal" data-tags="vision" href="https://github.com/Kumkum-IIT/HandDetection_using_OpenCV" target="_blank" rel="noopener">
+      <div class="proj-top"><em>2024</em><span class="arrow">↗</span></div>
+      <h3>Hand Gesture Detection</h3>
+      <p>Real-time OpenCV + MediaPipe gesture recognition on webcam.</p>
+      <div class="tags"><span>OpenCV</span><span>MediaPipe</span></div>
+    </a>
+    <a class="proj reveal" data-tags="vision" href="https://github.com/Kumkum-IIT/Text-detection" target="_blank" rel="noopener">
+      <div class="proj-top"><em>2024</em><span class="arrow">↗</span></div>
+      <h3>Text Detection & OCR</h3>
+      <p>OCR and image-processing scripts for text and object detection.</p>
+      <div class="tags"><span>OCR</span><span>OpenCV</span></div>
+    </a>
+    <div class="proj reveal" data-tags="data">
+      <div class="proj-top"><em>2024</em></div>
+      <h3>Restaurant Rating Prediction</h3>
+      <p>Feature engineering and tuned scikit-learn models.</p>
+      <div class="tags"><span>scikit-learn</span><span>Regression</span></div>
+    </div>
+  </div>
+  <p class="empty" id="proj-empty" hidden>No projects match that search.</p>
 </section>
 
 <!-- SKILLS -->
-<section id="skills">
-  <p class="eyebrow">Skills</p>
-  <h2>What I bring</h2>
+<section id="skills" class="section">
+  <div class="section-head reveal">
+    <p class="eyebrow">Skills</p>
+    <h2>What I bring</h2>
+  </div>
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>Python</span><span>SQL</span><span>PyTorch</span><span>LoRA</span><span>RAG</span><span>ChromaDB</span><span>FastAPI</span><span>React</span><span>TypeScript</span><span>Node.js</span><span>PostgreSQL</span><span>Docker</span><span>Power BI</span><span>pandas</span><span>scikit-learn</span><span>LangChain</span><span>Whisper</span><span>YOLOv8</span>
+      <span>Python</span><span>SQL</span><span>PyTorch</span><span>LoRA</span><span>RAG</span><span>ChromaDB</span><span>FastAPI</span><span>React</span><span>TypeScript</span><span>Node.js</span><span>PostgreSQL</span><span>Docker</span><span>Power BI</span><span>pandas</span><span>scikit-learn</span><span>LangChain</span><span>Whisper</span><span>YOLOv8</span>
+    </div>
+  </div>
   <div class="skills">
-    <div><h3>Product management</h3><p>PRDs with decision gates · KPIs and success criteria · RACI · capacity planning · experiment design · backlog prioritisation · data-driven PM</p></div>
-    <div><h3>AI & ML</h3><p>SLM architecture & evaluation · LLM fine-tuning (LoRA) · RAG (ChromaDB, reranking) · vision-language models · LangChain · scikit-learn · feature engineering</p></div>
-    <div><h3>Data & analytics</h3><p>SQL (window functions, CTEs; PostgreSQL, MySQL) · pandas, NumPy · hypothesis testing, regression, A/B testing · funnel & KPI analysis · data ownership</p></div>
-    <div><h3>Visualisation</h3><p>Power BI · Matplotlib · Seaborn · live dashboards with auditable data-quality panels</p></div>
-    <div><h3>Engineering</h3><p>Python · TypeScript · React · Node/Express · Django/DRF · FastAPI · PostgreSQL · Docker · Git · Linux · AWS basics</p></div>
-    <div><h3>Leadership</h3><p>Stakeholder alignment across 20+ departments · presenting to directors and management · teaching & onboarding · running 5 tracks in parallel</p></div>
+    <div class="skill reveal"><span class="ico">◆</span><h3>Product management</h3><p>PRDs with decision gates · KPIs and success criteria · RACI · capacity planning · experiment design · backlog prioritisation · data-driven PM</p></div>
+    <div class="skill reveal"><span class="ico">✦</span><h3>AI & ML</h3><p>SLM architecture & evaluation · LLM fine-tuning (LoRA) · RAG (ChromaDB, reranking) · vision-language models · LangChain · scikit-learn · feature engineering</p></div>
+    <div class="skill reveal"><span class="ico">▲</span><h3>Data & analytics</h3><p>SQL (window functions, CTEs; PostgreSQL, MySQL) · pandas, NumPy · hypothesis testing, regression, A/B testing · funnel & KPI analysis · data ownership</p></div>
+    <div class="skill reveal"><span class="ico">●</span><h3>Visualisation</h3><p>Power BI · Matplotlib · Seaborn · live dashboards with auditable data-quality panels</p></div>
+    <div class="skill reveal"><span class="ico">■</span><h3>Engineering</h3><p>Python · TypeScript · React · Node/Express · Django/DRF · FastAPI · PostgreSQL · Docker · Git · Linux · AWS basics</p></div>
+    <div class="skill reveal"><span class="ico">✚</span><h3>Leadership</h3><p>Stakeholder alignment across 20+ departments · presenting to directors and management · teaching & onboarding · running 5 tracks in parallel</p></div>
   </div>
 
   <div class="edu">
-    <div>
+    <div class="edu-card reveal">
       <h3>Education</h3>
-      <p><strong><a href="https://study.iitm.ac.in/ds/" target="_blank" rel="noopener">IIT Madras</a></strong> — BS in Data Science and Applications · 7.68 CGPA · 2021–2026 · <a href="assets/IITM_BS_Degree.jpg" target="_blank" rel="noopener">View degree ↗</a></p>
+      <p><strong><a href="https://study.iitm.ac.in/ds/" target="_blank" rel="noopener">IIT Madras</a></strong> — BS in Data Science and Applications · 7.68 CGPA · 2021–2026 · <a data-lightbox href="assets/IITM_BS_Degree.jpg" target="_blank" rel="noopener">View degree ↗</a></p>
       <p><strong><a href="https://puchd.ac.in" target="_blank" rel="noopener">Panjab University</a></strong> — Bachelor of Computer Applications · 7.7 CGPA · 2021–2024</p>
       <p class="muted">Both degrees completed concurrently under UGC norms.</p>
     </div>
-    <div>
+    <div class="edu-card reveal">
       <h3>Certifications</h3>
       <p><a href="https://online.stanford.edu/courses/cs229-machine-learning" target="_blank" rel="noopener">Machine Learning (CS229)</a> — Stanford Online, 2026</p>
       <p><a href="https://www.linkedin.com/learning/certificates/18e336dd97823154f8eb68dd35700d7d5e4a0548ab801d18b56f78d1b3ae92b6" target="_blank" rel="noopener">Data-Driven Product Management</a> — LinkedIn, 2026</p>
       <p><a href="https://www.linkedin.com/learning/certificates/c57e77fcc8837ebb7266323ce6f894496d337e65ed50e3fd5c09902645b5622a" target="_blank" rel="noopener">AWS ML Engineer – Associate (MLA-C01) cert prep</a> — LinkedIn, 2026</p>
     </div>
-    <div>
+    <div class="edu-card reveal">
       <h3>Beyond work</h3>
       <p>National-level luddi folk dancer for Chandigarh: 1st at Zonal, 2nd at Inter-Zonal Youth Festival.</p>
       <p>Created and led the Rotaract Midtown Open Mic, which outlasted my tenure.</p>
@@ -275,21 +450,36 @@
 </section>
 
 <!-- CONTACT -->
-<section id="contact" class="contact">
-  <h2>Let's talk.</h2>
-  <p class="lede">Open to roles in product, applied AI and data, and to conversations about KnowNow.</p>
-  <div class="hero-cta">
-    <a class="btn primary" href="mailto:kumkumkwatra@gmail.com">kumkumkwatra@gmail.com</a>
-    <a class="btn" href="https://www.linkedin.com/in/kumkum-kwatra-6336701a7" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="btn" href="https://github.com/Kumkum-IIT" target="_blank" rel="noopener">GitHub</a>
-    <a class="btn" href="assets/Kumkum_Kwatra_Resume.pdf" download>Download resume</a>
-    <a class="btn" href="https://knownow.it.com" target="_blank" rel="noopener">knownow.it.com</a>
+<section id="contact" class="section contact">
+  <div class="contact-card reveal">
+    <div class="aurora small" aria-hidden="true"><i></i><i></i></div>
+    <p class="eyebrow">Contact</p>
+    <h2>Let's <span class="grad">talk.</span></h2>
+    <p class="lede">Open to roles in product, applied AI and data, and to conversations about KnowNow.</p>
+    <div class="email-row">
+      <a class="btn primary big magnetic" href="mailto:kumkumkwatra@gmail.com">kumkumkwatra@gmail.com</a>
+      <button class="btn copy" id="copy-email" data-email="kumkumkwatra@gmail.com">Copy email</button>
+    </div>
+    <div class="hero-cta center">
+      <a class="btn" href="https://www.linkedin.com/in/kumkum-kwatra-6336701a7" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/Kumkum-IIT" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="assets/Kumkum_Kwatra_Resume.pdf" download>Download resume</a>
+      <a class="btn" href="https://knownow.it.com" target="_blank" rel="noopener">knownow.it.com</a>
+    </div>
   </div>
 </section>
 
 </main>
 <footer>© 2026 Kumkum Kwatra · <a href="https://github.com/Kumkum-IIT" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/kumkum-kwatra-6336701a7" target="_blank" rel="noopener">LinkedIn</a> · <a href="assets/Kumkum_Kwatra_Resume.pdf" target="_blank" rel="noopener">Resume</a></footer>
 
-<script src="script.js?v=7"></script>
+<button class="to-top" id="to-top" aria-label="Back to top">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog class="lightbox" id="lightbox" aria-label="Certificate preview">
+  <button class="icon-btn lb-close" id="lb-close" aria-label="Close">✕</button>
+  <img id="lb-img" alt="">
+  <a id="lb-open" target="_blank" rel="noopener">Open full size ↗</a>
+</dialog>
+
+<script src="script.js?v=10"></script>
 </body>
 </html>
