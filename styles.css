@@ -160,3 +160,9 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 2r
 .card.wide { grid-column: span 2; }
 .card.wide ul { columns: 2; column-gap: 1.5rem; }
 @media (max-width: 680px) { .card.wide { grid-column: auto; } .card.wide ul { columns: 1; } }
+.card.full { grid-column: 1 / -1; }
+.syllabus { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem 1.5rem; margin: 1rem 0 0; }
+.syllabus dt { font-weight: 600; font-size: .92rem; margin-bottom: .2rem; }
+.syllabus dd { margin: 0; color: var(--muted); font-size: .88rem; }
+@media (max-width: 860px) { .syllabus { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .syllabus { grid-template-columns: 1fr; } }
