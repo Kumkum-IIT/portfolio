@@ -144,3 +144,12 @@ section { max-width: var(--max); margin: 0 auto; padding: 5rem 1.25rem; }
 footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 2rem; border-top: 1px solid var(--line); }
 
 [hidden] { display: none !important; }
+
+/* Links */
+.links { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0 0; }
+.chip { font-size: .82rem; font-weight: 500; text-decoration: none; padding: .3rem .75rem; border-radius: 99px; border: 1px solid var(--line); color: var(--ink); background: var(--bg); }
+.chip:hover { border-color: var(--accent); color: var(--accent); }
+.card.feature .chip { background: transparent; color: #fdba74; border-color: #5a554d; }
+.timeline h3 a, .edu a, .lede a, .stats a, .proj-list strong a, footer a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+.proj-list strong a:hover, .timeline h3 a:hover, .edu a:hover { color: var(--accent); }
+.stats dd a { color: var(--accent); }
