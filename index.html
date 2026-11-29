@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kumkum Kwatra — Data, AI & Product</title>
+<meta name="description" content="Kumkum Kwatra: data analyst, applied ML practitioner and product lead at ANNAM.AI, IIT Ropar. Founder of KnowNow.">
+<meta property="og:title" content="Kumkum Kwatra — Data, AI & Product">
+<meta property="og:description" content="Data analytics, small language models and product leadership at ANNAM.AI, IIT Ropar. Building KnowNow.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/knownow-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#top">Kumkum Kwatra</a>
+  <nav>
+    <a href="#knownow">KnowNow</a>
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <p class="eyebrow">Data · Applied AI · Product</p>
+  <h1>I turn messy institutional data into decisions, and build the AI systems that act on them.</h1>
+  <p class="lede">Assistant Data Analyst at <strong>ANNAM.AI</strong>, the AI for Agriculture Centre of Excellence at IIT Ropar. I lead product planning for an agriculture small language model, run national-scale analytics, and ship full-stack tools. On my own time I'm building <a href="#knownow">KnowNow</a>.</p>
+  <div class="hero-cta">
+    <a class="btn primary" href="#knownow">See KnowNow</a>
+    <a class="btn" href="#contact">Get in touch</a>
+  </div>
+  <dl class="stats">
+    <div><dt>16</dt><dd>workstreams delivered in 4 months</dd></div>
+    <div><dt>96.55%</dt><dd>F1 on 13-language sentiment (Kaggle top 20)</dd></div>
+    <div><dt>2,110</dt><dd>hackathon participants analysed, shared with Google</dd></div>
+    <div><dt>4</dt><dd>software products built since July</dd></div>
+  </dl>
+</section>
+
+<!-- KNOWNOW -->
+<section id="knownow" class="knownow">
+  <div class="kn-head">
+    <img src="assets/knownow-logo-on-light.svg" alt="knowNow" class="kn-logo">
+    <span class="tag">Founder · building now</span>
+  </div>
+  <h2>One mood tap. Eleven faces. One real-world challenge a day.</h2>
+  <p class="lede">KnowNow is a consumer app that gets students and young professionals off the screen and into small, real-life challenges that build practical skills and confidence. It's live at <a href="https://knownow.it.com" target="_blank" rel="noopener">knownow.it.com</a>.</p>
+
+  <div class="kn-grid">
+    <div class="kn-demo" aria-label="Interactive demo of the KnowNow board">
+      <p class="demo-step" id="demo-q">How are you feeling today?</p>
+      <div class="moods" id="moods">
+        <button data-mood="low" aria-label="Low">😞</button>
+        <button data-mood="ok" aria-label="Okay">😐</button>
+        <button data-mood="high" aria-label="Great">😄</button>
+      </div>
+      <div class="board" id="board" hidden></div>
+      <p class="demo-note" id="demo-note">Tap a mood to deal the board.</p>
+    </div>
+
+    <div class="kn-points">
+      <div>
+        <h3>Revealed, not browsed</h3>
+        <p>The board shows eleven face-down tiles. Each emoji signals the <em>kind</em> of challenge (🧭 go somewhere, 🧠 learn something, 🔧 unstick something), so choice survives while the specific task stays a surprise. One re-roll: zero would assign the impossible, unlimited turns it back into a menu.</p>
+      </div>
+      <div>
+        <h3>Mood sets the effort ceiling</h3>
+        <p>Built on Fogg's B = MAP. A bad day lowers ability, so the app lowers the cost of the challenge, not its quality. Effort runs from 1 "quiet" to 5 "exposed".</p>
+      </div>
+      <div>
+        <h3>A small model with a narrow job</h3>
+        <p>A locally hosted small language model doesn't invent challenges. A hand-authored, human-reviewed bank supplies them, code selects eleven, and the model does four constrained rewrites: the challenge, why it matters to you, an if-then plan, and a reflection prompt.</p>
+      </div>
+      <div>
+        <h3>Goals that understand "less"</h3>
+        <p>Embeddings are nearly blind to negation ("spend <em>less</em> time alone" sits at 0.961 cosine to "more"). KnowNow maps goals to tags with a model and directional rules, so it never credits you for the opposite of what you asked.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="kn-strip">
+    <div><h4>Shipped</h4><p>Mood check-in, effort levels, reflection chips, streak-restoring coins, post-challenge mini-game, social feed with photos and voice notes, human-reviewed challenge suggestions, passkeys, push reminders, account deletion, staff access log.</p></div>
+    <div><h4>Stack</h4><p>Python server with a local SLM, curated challenge bank and tagger · Vite web front end · Docker / Gunicorn · own brand system and logo.</p></div>
+    <div><h4>Next</h4><p>A 40-item product backlog (Nov 2026) with an owner, acceptance criteria and a metric per item: trust and legal hardening first, then activation, a real landing page, and reminders that reach iPhone users.</p></div>
+  </div>
+</section>
+
+<!-- SELECTED WORK -->
+<section id="work">
+  <p class="eyebrow">Selected work · Jul – Nov 2026</p>
+  <h2>What I've delivered recently</h2>
+  <div class="cards">
+    <article class="card feature">
+      <span class="cat">Product · AI strategy</span>
+      <h3>Agri-SLM v1: PRD and programme plan</h3>
+      <p>Wrote the operating plan for an open 3–4B-parameter model for Indian agriculture in 11 Indic languages plus English.</p>
+      <ul>
+        <li>38 weeks, 6 phases, 7 pre-registered decision gates with pass criteria</li>
+        <li>7 success criteria and 5 balanced KPIs reviewed weekly</li>
+        <li>Full RACI, 3-layer QC with risk-tiered human review, pre-agreed cut order</li>
+        <li>Costed a 1,500-item benchmark at ~955 expert hours, justifying an agronomist budget line</li>
+      </ul>
+    </article>
+    <article class="card">
+      <span class="cat">Product · AI strategy</span>
+      <h3>Agriculture Engagement Platform</h3>
+      <p>Management concept note framing the SLM funding decision as a platform: a 3-source context architecture, a 5-layer system, a cost-aware query router, a 4 × H100 compute plan and a 6-month road to pilot.</p>
+    </article>
+    <article class="card">
+      <span class="cat">Data analytics</span>
+      <h3>HackCore 2026 analytics</h3>
+      <p>Live dashboard for a national hackathon: 556 teams, 2,110 participants, 299 raw institution spellings normalised to 224 institutions across 26 states/UTs, with an auditable data-quality panel. Shared with Google.</p>
+    </article>
+    <article class="card">
+      <span class="cat">Full-stack engineering</span>
+      <h3>NIRF360 portal</h3>
+      <p>Replaced email-and-spreadsheet data collection for every IIT Ropar department. React + TypeScript, Node/Express, PostgreSQL via TypeORM, JWT auth, file uploads, Docker.</p>
+    </article>
+    <article class="card">
+      <span class="cat">Policy research</span>
+      <h3>Urea diversion analysis</h3>
+      <p>Quantified industrial diversion rising from 0.45 to 1.7 MMT (+278%), traced it to a ~10× subsidy price gap, mapped hotspots, and proposed linking PM-KISAN land records with iFMS sales to flag anomalies.</p>
+    </article>
+    <article class="card">
+      <span class="cat">AI research</span>
+      <h3>SLM architecture & module evaluation</h3>
+      <p>Researched how a small language model should work end to end and how to evaluate each module on its own; this feeds the evaluation harness I own.</p>
+    </article>
+    <article class="card">
+      <span class="cat">Product design</span>
+      <h3>Annam app: three layers</h3>
+      <p>Led iterations combining engagement, weather and intelligence: an agri-signal engine weighing 7–8 parameters, a mandi price benchmark, and SLM/VLM plans. Ran parallel builds to test options rather than debate them.</p>
+    </article>
+    <article class="card">
+      <span class="cat">Rankings · stakeholders</span>
+      <h3>THE, IIRF & QS rankings</h3>
+      <p>Coordinated data across 20+ department contacts for three ranking exercises, reusing one network instead of starting fresh each time.</p>
+    </article>
+    <article class="card">
+      <span class="cat">Teaching</span>
+      <h3>2-week AI lecture series</h3>
+      <p>Taught students at Baba Farid and HRIT universities, from the ML pipeline and gradient descent to attention, transformers, agents and tool calling.</p>
+    </article>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <p class="eyebrow">Experience</p>
+  <h2>Where I've worked</h2>
+  <ol class="timeline">
+    <li>
+      <div class="when">Mar 2025 – Present</div>
+      <div>
+        <h3>Assistant Data Analyst · ANNAM.AI, IIT Ropar</h3>
+        <ul>
+          <li>Own the consolidated data of every IIT Ropar department: the ranking team's single source of truth.</li>
+          <li>Analysed NIRF, THE and QS parameters with SQL, Excel and Power BI; presented to the Director, and the recommended improvements were implemented.</li>
+          <li>Led gap analysis across ministries and partner organisations, removing redundant effort.</li>
+          <li>Onboarded and upskilled three AI engineers building an agriculture SLM.</li>
+          <li>Built RAG systems (ChromaDB, semantic retrieval, reranking, FastAPI) for analytics and product decisions.</li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <div class="when">Jun 2024 – Feb 2025</div>
+      <div>
+        <h3>Web Developer · Snakescript Solutions LLP</h3>
+        <ul>
+          <li>Built AI-powered tools (automation, chatbots, LLM features) on scalable Django/DRF applications.</li>
+          <li>Evaluated models and refined prompts directly with clients.</li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <div class="when">Jul 2022 – Feb 2023</div>
+      <div>
+        <h3>Cyber Intern · Chandigarh Police (with Infosys)</h3>
+        <ul><li>Anomaly detection and real-time cyber-threat analysis.</li></ul>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<!-- PROJECTS & PUBLICATIONS -->
+<section id="projects">
+  <p class="eyebrow">Projects & publications</p>
+  <h2>Research and builds</h2>
+  <div class="pubs">
+    <article>
+      <span class="cat">Publication · Accepted, Oct 2026</span>
+      <h3>AgriPerceiver: A Parameter-Efficient Vision-Language Model for Structured Macroscopic Crop Phenotyping</h3>
+      <p>ICA '26 Workshop (Springer)</p>
+    </article>
+    <article>
+      <span class="cat">Book chapter · Mar 2024</span>
+      <h3>Employing Data Analytics to Boost Customer Purchase & Experience</h3>
+      <p>In <em>Innovative Management Strategies in Business</em>; presented at a national conference, PEC Chandigarh.</p>
+    </article>
+  </div>
+  <ul class="proj-list">
+    <li><strong>Multilingual Sentiment Analysis</strong><span>LLaMA 3.1-8B + LoRA across 13 Indian languages. 96.55% F1, Kaggle top 20.</span><em>2026</em></li>
+    <li><strong>NIRF Ranking Analysis, IIT Ropar</strong><span>Python, Pandas and Power BI to find ranking gaps and performance trends.</span><em>2025</em></li>
+    <li><strong>Product-management portal</strong><span>One place to upload and track every project update.</span><em>2026</em></li>
+    <li><strong>LangChain AI Assistant</strong><span>Prompt chaining and memory for multi-step reasoning.</span><em>2025</em></li>
+    <li><strong>AI Web Scraper with Bots</strong><span>Selenium, BeautifulSoup and LangChain for structured extraction.</span><em>2024</em></li>
+    <li><strong>Influencer Sponsorship Platform</strong><span>Flask, Redis and Celery with async workflows and role-based dashboards.</span><em>2024</em></li>
+    <li><strong>Hand Gesture Detection</strong><span>Real-time OpenCV + MediaPipe gesture recognition on webcam.</span><em>2024</em></li>
+    <li><strong>Restaurant Rating Prediction</strong><span>Feature engineering and tuned scikit-learn models.</span><em>2024</em></li>
+  </ul>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <p class="eyebrow">Skills</p>
+  <h2>What I bring</h2>
+  <div class="skills">
+    <div><h3>Product management</h3><p>PRDs with decision gates · KPIs and success criteria · RACI · capacity planning · experiment design · backlog prioritisation · data-driven PM</p></div>
+    <div><h3>AI & ML</h3><p>SLM architecture & evaluation · LLM fine-tuning (LoRA) · RAG (ChromaDB, reranking) · vision-language models · LangChain · scikit-learn · feature engineering</p></div>
+    <div><h3>Data & analytics</h3><p>SQL (window functions, CTEs; PostgreSQL, MySQL) · pandas, NumPy · hypothesis testing, regression, A/B testing · funnel & KPI analysis · data ownership</p></div>
+    <div><h3>Visualisation</h3><p>Power BI · Matplotlib · Seaborn · live dashboards with auditable data-quality panels</p></div>
+    <div><h3>Engineering</h3><p>Python · TypeScript · React · Node/Express · Django/DRF · FastAPI · PostgreSQL · Docker · Git · Linux · AWS basics</p></div>
+    <div><h3>Leadership</h3><p>Stakeholder alignment across 20+ departments · presenting to directors and management · teaching & onboarding · running 5 tracks in parallel</p></div>
+  </div>
+
+  <div class="edu">
+    <div>
+      <h3>Education</h3>
+      <p><strong>IIT Madras</strong> — BS in Data Science and Programming · 7.68 CGPA · 2021–2026</p>
+      <p><strong>Panjab University</strong> — Bachelor of Computer Applications · 7.7 CGPA · 2021–2024</p>
+      <p class="muted">Both degrees completed concurrently under UGC norms.</p>
+    </div>
+    <div>
+      <h3>Certifications</h3>
+      <p>Machine Learning (CS229) — Stanford Online, 2026</p>
+      <p>Data-Driven Product Management — LinkedIn, 2026</p>
+      <p>AWS ML Engineer – Associate cert prep — LinkedIn, 2026</p>
+    </div>
+    <div>
+      <h3>Beyond work</h3>
+      <p>National-level luddi folk dancer for Chandigarh: 1st at Zonal, 2nd at Inter-Zonal Youth Festival.</p>
+      <p>Created and led the Rotaract Midtown Open Mic, which outlasted my tenure.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2>Let's talk.</h2>
+  <p class="lede">Open to roles in product, applied AI and data, and to conversations about KnowNow.</p>
+  <div class="hero-cta">
+    <a class="btn primary" href="mailto:kumkumkwatra@gmail.com">kumkumkwatra@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/kumkum-kwatra-6336701a7" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/Kumkum-IIT" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://knownow.it.com" target="_blank" rel="noopener">knownow.it.com</a>
+  </div>
+</section>
+
+</main>
+<footer>© 2026 Kumkum Kwatra</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
