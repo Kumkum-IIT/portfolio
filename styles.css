@@ -153,3 +153,7 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 2r
 .timeline h3 a, .edu a, .lede a, .stats a, .proj-list strong a, footer a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
 .proj-list strong a:hover, .timeline h3 a:hover, .edu a:hover { color: var(--accent); }
 .stats dd a { color: var(--accent); }
+.chip.conf { color: var(--muted); border-style: dashed; cursor: default; }
+.chip.conf:hover { color: var(--muted); border-color: var(--line); }
+.card.feature .chip.conf { color: #bdb6aa; }
+.conf-tag { font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); border: 1px dashed var(--line); border-radius: 99px; padding: .05rem .45rem; margin-left: .3rem; }
