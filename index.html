@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
 
@@ -116,16 +116,22 @@
       <p class="links"><a class="chip" href="https://docs.google.com/document/d/1wcRUcLDfe8zK2AS7EcSaxaHGlyUMByKWQH8mln88LmA/view" target="_blank" rel="noopener">Read the kick-off brief ↗</a> <a class="chip" href="https://github.com/Kumkum-IIT/mac_experimentation_slm" target="_blank" rel="noopener">AgriSLM Lab: on-device training workbench ↗</a></p>
     </article>
     <article class="card">
-      <span class="cat">Product · AI strategy</span>
-      <h3>Agriculture Engagement Platform</h3>
-      <p>Management concept note framing the SLM funding decision as a platform: a 3-source context architecture, a 5-layer system, a cost-aware query router, a 4 × H100 compute plan and a 6-month road to pilot.</p>
-      <p class="links"><span class="chip conf" title="Shared on request">🔒 Concept note deck · Confidential</span></p>
-    </article>
-    <article class="card">
       <span class="cat">Data analytics</span>
       <h3>HackCore 2026 analytics</h3>
       <p>Live dashboard for a national hackathon: 556 teams, 2,110 participants, 299 raw institution spellings normalised to 224 institutions across 26 states/UTs, with an auditable data-quality panel. Shared with Google.</p>
       <p class="links"><a class="chip" href="https://hackcore-analytics.vercel.app" target="_blank" rel="noopener">Live dashboard ↗</a> <a class="chip" href="https://github.com/Kumkum-IIT/hackcore-analytics" target="_blank" rel="noopener">Code ↗</a></p>
+    </article>
+    <article class="card wide">
+      <span class="cat">AI research</span>
+      <h3>SLM architecture & module evaluation</h3>
+      <p>Designed the evaluation framework for the SLM's Input Understanding Engine: nine modules across three stages (speech, language, dialect, intent, safety, prompt injection, OCR, vision, routing), scored on a governed 2,340-item corpus from real farmer queries.</p>
+      <ul>
+        <li>One headline metric and pre-set target per module, checked across 10 slice keys</li>
+        <li>Cascade loss: each module scored alone and inside the live pipeline</li>
+        <li>Oracle ablation ranked Vision (+17.8 pts) and OCR (+9.3) as the first fixes</li>
+        <li>CI release gates (55/55 passing), proven by injecting faults they must catch</li>
+      </ul>
+      <p class="links"><a class="chip" href="assets/IUE_Evaluation_Framework.pdf" target="_blank" rel="noopener">View the presentation ↗</a> <a class="chip" href="https://github.com/Kumkum-IIT/context_engines_evaluations" target="_blank" rel="noopener">Context-engine evaluation harness ↗</a> <span class="chip conf" title="Shared on request">🔒 IUE evaluation repo · Confidential</span></p>
     </article>
     <article class="card">
       <span class="cat">Full-stack engineering</span>
@@ -138,12 +144,6 @@
       <h3>Urea diversion analysis</h3>
       <p>Quantified industrial diversion rising from 0.45 to 1.7 MMT (+278%), traced it to a ~10× subsidy price gap, mapped hotspots, and proposed linking PM-KISAN land records with iFMS sales to flag anomalies.</p>
       <p class="links"><span class="chip conf" title="Shared on request">🔒 Analysis & source register · Confidential</span></p>
-    </article>
-    <article class="card">
-      <span class="cat">AI research</span>
-      <h3>SLM architecture & module evaluation</h3>
-      <p>Designed the evaluation framework for the SLM's Input Understanding Engine across nine modules (speech, dialect, intent, safety, prompt injection, OCR, vision, routing): golden sets from real farmer traffic, CI release gates, and oracle ablation to send engineering effort where the headroom is largest.</p>
-      <p class="links"><a class="chip" href="https://github.com/Kumkum-IIT/context_engines_evaluations" target="_blank" rel="noopener">Context-engine evaluation harness ↗</a> <span class="chip conf" title="Shared on request">🔒 IUE evaluation repo · Confidential</span></p>
     </article>
     <article class="card">
       <span class="cat">Rankings · stakeholders</span>
@@ -284,6 +284,6 @@
 </main>
 <footer>© 2026 Kumkum Kwatra · <a href="https://github.com/Kumkum-IIT" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/kumkum-kwatra-6336701a7" target="_blank" rel="noopener">LinkedIn</a> · <a href="assets/Kumkum_Kwatra_Resume.pdf" target="_blank" rel="noopener">Resume</a></footer>
 
-<script src="script.js"></script>
+<script src="script.js?v=7"></script>
 </body>
 </html>
