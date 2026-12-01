@@ -163,7 +163,7 @@
   $$('[data-count]').forEach(el => counter.observe(el));
 
   // Rotating role line
-  const roles = ['Data analyst at ANNAM.AI', 'Product lead for an agriculture SLM', 'Applied ML: LoRA, RAG, VLMs', 'Founder of KnowNow', 'Published at ICA 2026 (Springer)'];
+  const roles = ['Data analyst at ANNAM.AI', 'Building evals for an agriculture SLM', 'Applied ML: LoRA, RAG, VLMs', 'Founder of KnowNow', 'Published at ICA 2026 (Springer)'];
   const rot = $('#rotator');
   if (rot && !reduced) {
     let i = 0;
